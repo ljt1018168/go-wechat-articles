@@ -6,7 +6,7 @@
 >
 > **关注公众号「TaonyDaily」**：Go 后端技术原创日更，每篇都用真实实验说话。微信搜一搜「TaonyDaily」或扫码关注。
 >
-> <img src="https://img2023.cnblogs.com/blog/540671/202501/540671-20250113210304719-1455822600.png" width="180" alt="TaonyDaily 公众号二维码">
+> <img src="https://img2023.cnblogs.com/blog/540671/202501/540671-20250113210304719-1455822600.png" width="280" alt="TaonyDaily 公众号二维码">
 
 ---
 
@@ -178,7 +178,7 @@ codes/01-Go并发/ep01-2026-08-19/
 
 **怎么关注**：微信「搜一搜」搜索「TaonyDaily」或「涛哥」，或扫下方二维码。新文章每天更新，本仓库是已发文章的 Markdown 归档。
 
-<img src="https://img2023.cnblogs.com/blog/540671/202501/540671-20250113210304719-1455822600.png" width="200" alt="TaonyDaily 公众号二维码">
+<img src="https://img2023.cnblogs.com/blog/540671/202501/540671-20250113210304719-1455822600.png" width="300" alt="TaonyDaily 公众号二维码">
 
 如果这个仓库对你有用，欢迎点个 Star —— 这是最直接的反馈。
 
