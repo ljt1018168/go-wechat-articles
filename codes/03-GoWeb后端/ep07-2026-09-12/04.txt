@@ -1,0 +1,3 @@
+无 singleflight -> DB 回源 1000 次
+有 singleflight -> DB 回源 1 次
+合并比 = 1000:1

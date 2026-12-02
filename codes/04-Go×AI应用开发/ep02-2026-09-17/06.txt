@@ -1,0 +1,15 @@
+===== 场景一：单个 tool call（巴黎） =====
+[turn 1] finish_reason=tool_calls  rt=2.033ms
+  ↳ 模型建议调用 get_weather(args="{\"city\":\"Paris\"}", 类型=string)
+  ✅ 执行 get_weather(Paris) -> {"city":"Paris","temp_c":18,"condition":"sunny"}
+[turn 2] finish_reason=stop  rt=178.208µs
+💬 最终回答: 巴黎 18°C 晴，东京 22°C 多云。已为你查到天气。
+
+===== 场景二：并行 tool call（巴黎 + 东京） =====
+[turn 1] finish_reason=tool_calls  rt=187.583µs
+  ↳ 模型建议调用 get_weather(args="{\"city\":\"Paris\"}", 类型=string)
+  ✅ 执行 get_weather(Paris) -> {"city":"Paris","temp_c":18,"condition":"sunny"}
+  ↳ 模型建议调用 get_weather(args="{\"city\":\"Tokyo\"}", 类型=string)
+  ✅ 执行 get_weather(Tokyo) -> {"city":"Tokyo","temp_c":22,"condition":"cloudy"}
+[turn 2] finish_reason=stop  rt=154.583µs
+💬 最终回答: 巴黎 18°C 晴，东京 22°C 多云。已为你查到天气。

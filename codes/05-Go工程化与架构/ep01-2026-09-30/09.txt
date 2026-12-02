@@ -1,0 +1,5 @@
+--- FAIL: TestParseAmount_DeliberatelyWrongCase (0.00s)
+    --- PASS: TestParseAmount_DeliberatelyWrongCase/正常 (0.00s)
+    --- PASS: TestParseAmount_DeliberatelyWrongCase/排最后的错误用例 (0.00s)
+    --- FAIL: TestParseAmount_DeliberatelyWrongCase/我故意写错的期望 (0.00s)
+FAIL

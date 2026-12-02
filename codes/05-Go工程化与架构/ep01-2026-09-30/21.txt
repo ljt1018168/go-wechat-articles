@@ -1,0 +1,3 @@
+github.com/taoge/gotest-demo/money/money.go:88:	ApplyDiscount		100.0%
+github.com/taoge/gotest-demo/money/money.go:30:	ParseAmount		95.8%
+github.com/taoge/gotest-demo/money/money.go:77:	FormatCents		75.0%

@@ -1,0 +1,6 @@
+覆盖率 68.9% < 80%  不通过
+拉低覆盖率的函数:
+  order/order.go:47:	TotalWithDiscount	0.0%
+  shipping/shipping.go:12:	Valid			0.0%
+  shipping/shipping.go:20:	Rate			0.0%
+exit=1

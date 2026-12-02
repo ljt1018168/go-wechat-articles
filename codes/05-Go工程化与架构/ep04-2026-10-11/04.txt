@@ -1,0 +1,2 @@
+GoFiles = [darwin_only.go plain.go]
+IgnoredGoFiles = [generate_tag.go ignore_tag.go tools_tag.go windows_only.go]

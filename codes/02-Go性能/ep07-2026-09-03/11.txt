@@ -1,0 +1,7 @@
+GOMAXPROCS=10  CPU密集goroutine=40 (4x)  干扰源=每块后 Gosched
+  应用层唤醒延迟   p50=73µs  p90=101µs  p99=646µs  max=2.008ms
+  /sched/latencies p50=0.328ms p99=0.655ms max=3.670ms (采样数=22373)
+
+GOMAXPROCS=10  CPU密集goroutine=80 (8x)  干扰源=每块后 Gosched
+  应用层唤醒延迟   p50=73µs  p90=102µs  p99=795µs  max=3.138ms
+  /sched/latencies p50=0.786ms p99=1.311ms max=5.243ms (采样数=22507)

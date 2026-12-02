@@ -1,0 +1,2 @@
+[server] client gone, stop generating   ← 服务端也停了
+耗时=301ms err=context deadline exceeded events=5 已收="Go 调大模型 API"

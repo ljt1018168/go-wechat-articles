@@ -1,0 +1,9 @@
+[build] OpenDB
+[build] NewUserRepo
+[build] NewOrderService
+[build] NewCache
+[build] NewServer
+[start] Server.Start
+[stop]  Server.Stop
+[close] Cache.Close
+[close] DB.Close

@@ -1,0 +1,5 @@
+$ go test -cover -coverprofile=o1.out ./order
+$ go tool cover -func=o1.out
+order.go:28:	TotalCents		90.9%
+order.go:47:	TotalWithDiscount	0.0%
+total:				66.7%

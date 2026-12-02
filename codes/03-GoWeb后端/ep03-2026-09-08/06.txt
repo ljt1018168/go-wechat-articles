@@ -1,0 +1,3 @@
+panic: pattern "/{resource}/latest" (registered at .../main.go:83) conflicts with pattern "/posts/{id}" (registered at .../main.go:82):
+/{resource}/latest and /posts/{id} both match some paths, like "/posts/latest".
+But neither is more specific than the other.

@@ -1,0 +1,3 @@
+TopK=3   组装后 Prompt 长度=163 字符（约 244 token）
+TopK=5   组装后 Prompt 长度=246 字符（约 369 token）
+TopK=10  组装后 Prompt 长度=459 字符（约 688 token）

@@ -1,0 +1,2 @@
+20 QPS / 并发 5 :  p50=3ms    p99=652ms   max=652ms
+5  QPS / 并发 2 :  p50=2602ms  p99=5602ms  max=5602ms

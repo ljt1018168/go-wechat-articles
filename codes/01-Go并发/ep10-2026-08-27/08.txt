@@ -1,0 +1,3 @@
+无限制并发(1000 任务): 峰值 goroutine +1000, 耗时 6.17ms
+semaphore 限流(并发=8): 峰值 goroutine +29, 耗时 772ms
+限流把峰值 goroutine 从 1000 压到 29（约 34x），代价是多花 766ms 墙钟

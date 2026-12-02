@@ -1,0 +1,5 @@
+SELECT id FROM jobs
+ WHERE status = 'pending'
+ ORDER BY id
+ LIMIT 1
+ FOR UPDATE SKIP LOCKED;

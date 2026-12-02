@@ -1,0 +1,10 @@
+$ go test ./notify/ -run 'TestWelcome' -v -count=1
+
+=== RUN   TestWelcome_WithGomock
+--- PASS: TestWelcome_WithGomock (0.00s)
+=== RUN   TestWelcome_WithFake
+    welcome_test.go:113: 每个用户应该恰好收到一封欢迎邮件
+            实际发出 4 封（Welcome 返回 4）
+            实际收件人分布: map[alice@example.com:1 bob@example.com:2 carol@example.com:1]
+            期望收件人分布: map[alice@example.com:1 bob@example.com:1 carol@example.com:1]
+--- FAIL: TestWelcome_WithFake (0.00s)

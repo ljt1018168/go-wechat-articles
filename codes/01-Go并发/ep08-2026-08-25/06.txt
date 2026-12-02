@@ -1,0 +1,8 @@
+WARNING: DATA RACE
+Read at 0x00c0001a2038 by goroutine 10:
+  main.main.func1()
+      /tmp/.../main.go:20 +0x94
+Previous write at 0x00c0001a2038 by goroutine 9:
+  main.main.func1()
+      /tmp/.../main.go:20 +0xa4
+...

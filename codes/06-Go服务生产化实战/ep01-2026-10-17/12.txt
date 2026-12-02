@@ -1,0 +1,6 @@
+ForTenant("")            → err = store: 没有有效的租户 Scope，拒绝执行 (拿到的租户 ID = "")
+外部 store.Scope{}        → 编译通过（零值字面量是允许的）
+用零值 Scope 查询          → err = store: 没有有效的租户 Scope，拒绝执行（fail closed）
+AllTenants("  ")          → err = store.AllTenants: 必须写明跨租户的理由
+AllTenants(带理由)         → CrossTenant = true, reason = "月度盘点：只聚合计数"
+用跨租户 Scope 写单        → err = CreateOrder: 不允许用跨租户 Scope 写入

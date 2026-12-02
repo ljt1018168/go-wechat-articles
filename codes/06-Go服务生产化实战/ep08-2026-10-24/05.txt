@@ -1,0 +1,10 @@
+--- A: 只实现 Handle，然后调用了 .With(...) ---
+{"time":"...","level":"INFO","msg":"settle start","service":"order","order_id":"o_1"}
+--- A: 不调 .With(...) 时，trace_id 是有的 ---
+{"time":"...","level":"INFO","msg":"settle start","order_id":"o_1","trace_id":"4bf92f3577b34da6"}
+--- B: WithAttrs/WithGroup 都返回包装层 ---
+{"time":"...","level":"INFO","msg":"settle start","service":"order","order_id":"o_2","trace_id":"4bf92f3577b34da6"}
+--- B: 但调用点用了 Info 而不是 InfoContext ---
+{"time":"...","level":"INFO","msg":"settle start","service":"order","order_id":"o_3"}
+--- B: 用了包级 slog.Info，绕过自定义 logger ---
+2026/10/24 08:08:15 INFO settle start order_id=o_4

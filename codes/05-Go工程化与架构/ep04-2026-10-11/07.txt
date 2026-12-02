@@ -1,0 +1,1 @@
+exp4a/b_fail.go:3: running "sh": exit status 3

@@ -1,0 +1,13 @@
+messages = [用户问题]
+for {
+    回复 = 调模型(messages)
+    messages = append(messages, 回复)        // 关键：原样加回
+    if 回复.finish_reason == "stop" {
+        return 回复.content
+    }
+    for tc in 回复.tool_calls {
+        结果 = 执行工具(tc)
+        messages = append(messages, {role:"tool", tool_call_id: tc.id, content: 结果})
+    }
+    // 不 return，继续下一轮
+}

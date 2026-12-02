@@ -1,0 +1,2 @@
+go=go1.23.3 GOMAXPROCS=1 GODEBUG="asyncpreemptoff=1"
+（无任何 tick 输出，进程一直挂在那里）

@@ -1,0 +1,5 @@
+租户                 5%    10%    20%
+tenant-0006     false  false   true
+tenant-0007     false  false  false
+tenant-0008     false   true   true
+同一租户连续问 10 次，答案一致

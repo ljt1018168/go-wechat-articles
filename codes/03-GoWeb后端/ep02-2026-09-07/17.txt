@@ -1,0 +1,3 @@
+无超时:          status=200 耗时=2.002s body="done"        (客户端干等 2s)
+TimeoutHandler:  status=503 耗时=121ms  body="请求处理超时" (返回 503，保护客户端)
+withTimeout:     status=200 耗时=122ms  body="aborted: context deadline exceeded" (handler 自己感知 deadline 提前返回)

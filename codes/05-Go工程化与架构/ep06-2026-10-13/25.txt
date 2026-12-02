@@ -1,0 +1,8 @@
+>>> 给服务端发 SIGTERM
+>>> 客户端结果：流完整收到 100 条，耗时 2.182s（期间服务端收到了 SIGTERM）
+>>> 优雅退出期间，尝试发起一个新的 RPC：
+CreateOrder -> code=Unavailable(14) message="... dial tcp 127.0.0.1:50051: connect: connection refused"
+>>> 服务端日志：
+shutdown signal received signal=terminated
+graceful stop done orders_in_memory=100
+server exited cleanly

@@ -1,0 +1,5 @@
+$ ./memdemo -mode=churn -out=churn.prof
+mode=churn  TotalAlloc=126MB  HeapAlloc=1MB    NumGC=46
+
+$ ./memdemo -mode=cache -out=cache.prof
+mode=cache  TotalAlloc=126MB  HeapAlloc=126MB  NumGC=7

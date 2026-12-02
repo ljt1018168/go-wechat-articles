@@ -1,0 +1,5 @@
+连续失败 6 次后的状态：open（默认 ReadyToTrip 是 ConsecutiveFailures > 5，第 6 次才开）
+open 期间调用：err=circuit breaker is open（下游一次都没被打到）
+half-open 并发 20 个：放行 1 个，返回 ErrTooManyRequests 19 个，之后状态 closed
+连续丢 10 个 context.Canceled（IsExcluded 命中）后的计数：Requests=10 Failures=0，状态 closed
+状态迁移轨迹：[closed->open open->half-open half-open->closed]

@@ -1,0 +1,6 @@
+goos: darwin
+goarch: arm64
+pkg: chanep03
+cpu: Apple M4
+BenchmarkUnbufferedHandshake-10   10551915   105.1 ns/op   0 B/op   0 allocs/op
+BenchmarkBufferedHandshake-10     50486013    23.63 ns/op   0 B/op   0 allocs/op

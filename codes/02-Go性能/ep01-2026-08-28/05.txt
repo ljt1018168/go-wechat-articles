@@ -1,0 +1,2 @@
+BenchmarkWrong-10   205981   6112 ns/op   81920 B/op   1 allocs/op
+BenchmarkRight-10   531876   2250 ns/op       0 B/op   0 allocs/op

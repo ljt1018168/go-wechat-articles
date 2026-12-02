@@ -1,0 +1,3 @@
+internal/pricing/price.go:13:16: Error return value of `json.Unmarshal` is not checked (errcheck)
+internal/pricing/price.go:13:2: G104: Errors unhandled (gosec)
+gate: 本次改动引入了 2 个问题（全仓共 40 个，存量不拦）

@@ -1,0 +1,7 @@
+goos: darwin
+goarch: arm64
+pkg: syncpool_demo
+cpu: Apple M4
+BenchmarkAllocateFresh-10      27142485       88.29 ns/op     1048 B/op       2 allocs/op
+BenchmarkPoolReuse-10          333867114        7.196 ns/op       0 B/op       0 allocs/op
+BenchmarkPoolReuseParallel-10  1000000000        1.521 ns/op       0 B/op       0 allocs/op

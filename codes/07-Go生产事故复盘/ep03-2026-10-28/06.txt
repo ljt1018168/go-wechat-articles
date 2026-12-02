@@ -1,0 +1,2 @@
+baseline  : gc=1 total=6.5MB
+after mmap: gc=1 total=6.5MB

@@ -1,0 +1,2 @@
+GOMEMLIMIT 的计量 = Sys − HeapReleased
+                  = /memory/classes/total:bytes − /memory/classes/heap/released:bytes

@@ -1,0 +1,4 @@
+terminationGracePeriodSeconds
+  > preStop
+  + 最长请求耗时
+  + 一点余量

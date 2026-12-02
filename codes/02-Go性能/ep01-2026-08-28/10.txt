@@ -1,0 +1,11 @@
+                  │   old.txt   │               new.txt               │
+                  │    sec/op   │   sec/op     vs base                │
+Concat-10          1795.0n ± 1%   164.4n ± 1%  -90.84% (p=0.000 n=10)
+
+                  │   old.txt   │              new.txt               │
+                  │    B/op     │    B/op     vs base                │
+Concat-10          5664.0 ± 0%   248.0 ± 0%  -95.62% (p=0.000 n=10)
+
+                  │   old.txt   │              new.txt               │
+                  │  allocs/op  │ allocs/op   vs base                │
+Concat-10          99.000 ± 0%   5.000 ± 0%  -94.95% (p=0.000 n=10)

@@ -1,0 +1,1 @@
+WARNING: [core] Adjusting keepalive ping interval to minimum period of 10s

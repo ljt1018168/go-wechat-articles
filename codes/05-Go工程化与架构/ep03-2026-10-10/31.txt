@@ -1,0 +1,2 @@
+internal/pricing/price.go:29:1: directive `//nolint` should mention specific linter such as `//nolint:my-linter` (nolintlint)
+internal/pricing/price.go:29:1: directive `//nolint` should provide explanation such as `//nolint // this is why` (nolintlint)

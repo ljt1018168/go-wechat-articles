@@ -1,0 +1,3 @@
+上游只给 200ms：通过 60 个，未通过 940 个，p99=151ms
+    *errors.errorString: rate: Wait(n=1) would exceed context deadline 940
+    通过                                                         60

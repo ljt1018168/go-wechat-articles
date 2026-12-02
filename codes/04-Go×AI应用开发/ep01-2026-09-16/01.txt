@@ -1,0 +1,6 @@
+data: {"choices":[{"delta":{"content":"Go"}}]}
+
+data: {"choices":[{"delta":{"content":" 调"}}]}
+
+data: [DONE]
+

@@ -1,0 +1,2 @@
+CreateOrder ok: id=ord-00000001 total=153625 items=50 status=STATUS_CREATED
+GetOrder(不存在) -> code=NotFound(5) message="订单 ord-99999999 不存在" details=0

@@ -1,0 +1,9 @@
+21 issues:
+* errcheck: 10
+* errorlint: 1
+* gosec: 2
+* govet: 1
+* ineffassign: 1
+* noctx: 1
+* perfsprint: 1
+* unused: 4

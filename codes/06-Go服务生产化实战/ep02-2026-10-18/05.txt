@@ -1,0 +1,1 @@
+{"level":"INFO","msg":"boot","cfg":{"DSN":"hunter2-hunter2","APIKey":"hunter2-…"}}

@@ -1,0 +1,2 @@
+[300ms 超时] 耗时 302.013583ms, err=queryUser(1) 被取消: context deadline exceeded
+[ 2s 超时 ] 耗时 800.389625ms, user=user-2 err=<nil>

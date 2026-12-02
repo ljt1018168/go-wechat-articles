@@ -1,0 +1,16 @@
+--- 什么都不配 ---
+启动中止，错误 2 条：
+HTTP_ADDR 为空：留空会让 net/http 去监听 :80
+DB_DSN 为空但 DB 是必需的
+
+--- 端口写成 0 ---
+启动中止，错误 1 条：
+HTTP_ADDR 端口是 0：内核会随机分配，服务起来了但没人找得到
+
+--- 时长写成 30 ---
+启动中止，错误 2 条：
+SHUTDOWN_TIMEOUT="30" 不是时长，需要类似 10s 的写法
+SHUTDOWN_TIMEOUT=0s：<=0 等于不等待
+
+--- 全对 ---
+启动通过: [env=dev addr=:8080 shutdown=10s db_max_open=20 db_dsn=[redacted] api_key=[redacted]]

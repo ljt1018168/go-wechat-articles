@@ -1,0 +1,8 @@
+重排前 Top3：
+  [1] 向量数据库如 Milvus 和 Qdrant 专门存储和检索高维向量
+  [2] Go 的 goroutine 泄漏通常发生在忘记关闭 channel 或者没消费完的时候
+  [3] Go 的 pprof 可以用来做 CPU 和内存的性能分析
+重排后 Top3：
+  [1] Go 的 goroutine 泄漏通常发生在忘记关闭 channel 或者没消费完的时候
+  [2] Go 的 context 用来在 goroutine 之间传递取消信号和超时控制
+  [3] Go 的 channel 用于 goroutine 之间安全地传递数据

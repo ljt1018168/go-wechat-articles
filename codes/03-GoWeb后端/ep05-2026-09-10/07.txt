@@ -1,0 +1,1 @@
+单实例 MaxOpenConns ≈ DB max_connections ÷ Pod 数量 × 安全系数(如 0.8)

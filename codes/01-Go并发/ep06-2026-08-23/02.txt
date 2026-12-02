@@ -1,0 +1,4 @@
+[基线] 当前 goroutine 数: 1
+[泄漏] 泄漏后 goroutine 数: 50003（新增 50002）
+      —— runtime 没有任何报错、warning，它根本不知道这些 goroutine 堵了
+[内存] 这批泄漏 goroutine 占用 Sys +130.8 MiB（约 2742 B/个），Alloc +27.3 MiB

@@ -1,0 +1,9 @@
+=== 场景一：客户端 500ms 后断开，看服务端 handler 何时停 ===
+  -> 客户端返回 err: context deadline exceeded
+[good] 客户端断开，第 3 轮提前退出，实际干活 604.860792ms
+  -> 客户端返回 err: context deadline exceeded
+[bad]  自带 ctx 没拦住，硬跑了 20 轮，耗时 4.035402291s（客户端早跑了）
+
+=== 场景二：客户端老老实实等 6s，走完整流程 ===
+[good] 正常完成 20 轮，耗时 4.0336705s
+  -> 客户端返回 err: <nil>

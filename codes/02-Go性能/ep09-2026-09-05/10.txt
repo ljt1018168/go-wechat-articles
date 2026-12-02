@@ -1,0 +1,2 @@
+    6.02GB 50.05% 50.05%     6.02GB 50.05%  strings.(*Builder).grow
+    5.97GB 49.63% 99.69%     5.97GB 49.67%  go-perf-ep09.renderLineFast

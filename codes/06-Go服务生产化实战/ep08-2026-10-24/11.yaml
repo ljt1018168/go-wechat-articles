@@ -1,0 +1,18 @@
+route:
+  group_by: ["alertname", "job"]     # 同类告警合并成一条通知
+  group_wait: 30s                    # 等 30 秒，攒一批一起发
+  group_interval: 5m
+  repeat_interval: 4h                # 已经在响的，别每 5 分钟再吵一次
+  routes:
+    - matchers: [severity="page"]
+      receiver: phone
+      repeat_interval: 1h
+    - matchers: [severity="ticket"]
+      receiver: im
+      repeat_interval: 12h
+
+inhibit_rules:
+  # 机器/进程已经挂了，就别再报它身上的业务指标异常
+  - source_matchers: [alertname="OrdersTargetDown"]
+    target_matchers: [job="orders", severity=~"page|ticket"]
+    equal: ["job", "instance"]

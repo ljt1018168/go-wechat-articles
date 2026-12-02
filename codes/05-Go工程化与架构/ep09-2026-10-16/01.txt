@@ -1,0 +1,17 @@
+skelab/
+├── go.mod                        module skelab, go 1.26.0
+├── internal/
+│   ├── app/                      业务逻辑（两版共用）
+│   │   ├── store.go              订单 / 库存 / 支付三张表的读写
+│   │   ├── orchestrator.go       微服务版的跨服务编排与补偿
+│   │   ├── http.go               两版的路由
+│   │   └── types.go
+│   └── skel/                     服务骨架（两版共用）
+│       ├── httpkit.go            中间件、就绪探针、优雅退出
+│       └── log.go                slog 结构化日志
+├── cmd/
+│   ├── monolith/                 单体版：一个进程三块业务，一个库
+│   ├── svc/                      微服务版：-role 决定自己是谁，各自一个库
+│   ├── lb/                       最小负载均衡：只把流量发给 /readyz 通过的后端
+│   └── lab/                      实验台：负载生成、故障隔离、一致性对账
+└── bench/

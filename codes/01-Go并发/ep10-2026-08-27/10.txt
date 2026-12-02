@@ -1,0 +1,2 @@
+BenchmarkScatterSequential-10   100   1044839 ns/op   1 B/op   0 allocs/op
+BenchmarkScatterErrGroup-10     438    279356 ns/op   683 B/op   11 allocs/op

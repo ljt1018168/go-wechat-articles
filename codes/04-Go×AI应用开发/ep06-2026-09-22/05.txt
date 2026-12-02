@@ -1,0 +1,12 @@
+[1] initialize            3.38 ms
+    协议版本=2025-06-18  server=go-mini-mcp@1.0.0
+[2] initialized 通知     0.00 ms（无响应，符合规范）
+[3] tools/list           0.15 ms
+    发现工具：
+     - rag_search   在本地知识库里做 TF-IDF 向量检索，返回最相关的片段（演示把 RAG 接进 MCP）
+     - add          两个数相加，演示带 number 类型参数的工具
+[4] tools/call rag      0.19 ms
+    [1] (score=0.4151) goroutine 泄漏：开了 goroutine 却没退出通道，导致协程永远阻塞。排查方法是在启动时用 runtime.NumGoroutine 打点，或者接 go.uber.org/goleak 在测试里检测。
+    [2] (score=0.0000) channel 是 Go 的 CSP 并发原语，本身不是消息队列。无缓冲 channel 的发送和接收必须同时就绪，否则阻塞；缓冲 channel 满了也会阻塞发送。
+[5] tools/call add       0.03 ms
+    3 + 4 = 7

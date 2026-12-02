@@ -1,0 +1,8 @@
+        P0 本地队列          P1 本地队列           全局队列 GRQ
+        [G][G][G]            [G][G]                [G][G][G]
+           ^                   ^                      ^
+           |  M0 绑定 P0        |  M1 绑定 P1           |
+        (OS 线程)            (OS 线程)
+
+空闲 P 会从别的 P 偷走一半 goroutine（work stealing）；
+某个 goroutine 阻塞时，P 解绑当前 M，M 去执行别的 G，不空转。

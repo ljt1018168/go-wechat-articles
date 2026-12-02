@@ -1,0 +1,4 @@
+BenchmarkNoMiddleware-10          973 ns/op   6042 B/op   18 allocs/op
+BenchmarkChain5-10               929 ns/op   6106 B/op   19 allocs/op
+BenchmarkRecoverRequestID-10     1083 ns/op  6582 B/op   25 allocs/op
+BenchmarkRealChain-10            2665 ns/op  6662 B/op   29 allocs/op

@@ -1,0 +1,4 @@
+Config ─┬─ Logger ─────┬─ UserRepo ── OrderService ─┐
+        ├─ DB ─────────┘                            ├── Server
+        ├─ Cache ──────────────────────────────────┘
+        └─ Broker

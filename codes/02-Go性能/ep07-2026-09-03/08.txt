@@ -1,0 +1,15 @@
+GOMAXPROCS=10  CPU密集goroutine=10 (1x)  干扰源=不让出
+  应用层唤醒延迟   p50=29.352ms  p90=39.412ms  p99=49.861ms  max=77.55ms
+  /sched/latencies p50=0.001ms p99=0.025ms max=41.943ms (采样数=2105)
+
+GOMAXPROCS=10  CPU密集goroutine=20 (2x)  干扰源=不让出
+  应用层唤醒延迟   p50=26.847ms  p90=40.127ms  p99=56.831ms  max=80.143ms
+  /sched/latencies p50=25.166ms p99=83.886ms max=134.218ms (采样数=2105)
+
+GOMAXPROCS=10  CPU密集goroutine=40 (4x)  干扰源=不让出
+  应用层唤醒延迟   p50=28.511ms  p90=39.585ms  p99=52.284ms  max=81.923ms
+  /sched/latencies p50=100.663ms p99=201.327ms max=234.881ms (采样数=2108)
+
+GOMAXPROCS=10  CPU密集goroutine=80 (8x)  干扰源=不让出
+  应用层唤醒延迟   p50=25.767ms  p90=39.617ms  p99=53.528ms  max=88.642ms
+  /sched/latencies p50=201.327ms p99=402.653ms max=1073.742ms (采样数=2121)

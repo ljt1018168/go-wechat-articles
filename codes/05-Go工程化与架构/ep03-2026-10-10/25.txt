@@ -1,0 +1,4 @@
+old/old.go:12:16: Error return value of `json.Unmarshal` is not checked (errcheck)
+old/old.go:17:16: Error return value of `json.Unmarshal` is not checked (errcheck)
+2 issues:
+* errcheck: 2

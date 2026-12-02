@@ -1,0 +1,3 @@
+BenchmarkContextValue-10      466419648      2.354 ns/op    0 B/op    0 allocs/op
+BenchmarkExplicitParam-10    1000000000      0.2245 ns/op   0 B/op    0 allocs/op
+BenchmarkContextValueDeep-10  515255683      2.361 ns/op    0 B/op    0 allocs/op

@@ -1,0 +1,4 @@
+wire: missing/wiredep/injector.go:22:1: inject NewServer: no provider found for example.com/di/domain.UserRepo
+	needed by *example.com/di/domain.OrderService in provider set "badSet" (injector.go:13:14)
+	needed by *example.com/di/domain.Server in provider set "badSet" (injector.go:13:14)
+wire: example.com/di/missing/wiredep: generate failed

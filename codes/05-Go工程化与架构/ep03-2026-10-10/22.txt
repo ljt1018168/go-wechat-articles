@@ -1,0 +1,5 @@
+-n, --new                                   只报未提交改动（或 HEAD~）
+    --new-from-rev REV                      只报 REV 之后的新问题
+    --new-from-merge-base BRANCH            只报相对公共祖先的新问题
+    --new-from-patch PATH                   只报某个 patch 里的新问题
+    --whole-files                           把「被改动文件」整体纳入范围

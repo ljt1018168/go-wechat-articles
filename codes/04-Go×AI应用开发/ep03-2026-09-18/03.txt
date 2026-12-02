@@ -1,0 +1,7 @@
+[turn 0] finish_reason=tool_calls
+   → tool_call: getWeather({"city":"Paris"})
+   → tool_call: getWeather({"city":"Tokyo"})
+   ← tool[call_paris]: Paris: 18°C, 多云
+   ← tool[call_tokyo]: Tokyo: 22°C, 晴
+[turn 1] finish_reason=stop
+最终答复: 巴黎 18°C 多云；东京 22°C 晴。东京比巴黎暖约 4°C。

@@ -1,0 +1,5 @@
+sampler                                创建span   导出span   实际比例
+AlwaysSample                              3000      3000      1.000
+TraceIDRatioBased(0.1)                    3000       289      0.096
+ParentBased(TraceIDRatioBased(0.1))       3000       279      0.093
+TraceIDRatioBased(0)                      3000         0      0.000

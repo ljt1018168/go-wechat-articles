@@ -1,0 +1,3 @@
+notify/bench_test.go:91:24: cannot use ms (variable of type *mocks.MockSender) as notify.Sender
+    in argument to notify.New: *mocks.MockSender does not implement notify.Sender
+    (missing method SendBatch)

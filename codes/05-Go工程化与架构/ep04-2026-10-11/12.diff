@@ -1,0 +1,10 @@
+9a10,13
+> 	case OrderCancelled:
+> 		return "OrderCancelled"
+> 	case OrderClosed:
+> 		return "OrderClosed"
+20,23d23
+< 	case OrderCancelled:
+< 		return "OrderCancelled"
+< 	case OrderClosed:
+< 		return "OrderClosed"

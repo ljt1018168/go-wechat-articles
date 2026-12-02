@@ -1,0 +1,2 @@
+手写:  OpenDB → NewCache → NewUserRepo → NewOrderService → NewServer
+wire:  OpenDB → NewUserRepo → NewOrderService → NewCache → NewServer

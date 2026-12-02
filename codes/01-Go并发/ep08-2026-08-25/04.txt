@@ -1,0 +1,7 @@
+fatal error: concurrent map writes
+
+goroutine 35 [running]:
+main.main.func1(0x10)
+	/tmp/.../main.go:17 +0x5c
+...
+exit status 2

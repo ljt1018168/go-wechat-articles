@@ -1,0 +1,8 @@
+GET  /api/orders            （不带租户头）        → HTTP 400
+GET  /api/orders?status=paid（租户头 A）          → 200，8 条，租户集合 {0199a5c8}
+POST /api/orders           （租户头 A）          → 201
+     {"id":"01a14730-0082-7d37-b952-5b0a4fa693ee","tenant_id":"0199a5c8-…-0001",
+      "customer":"新客户-001","amount_cents":18800,"status":"pending", …}
+GET  /api/orders/{上面这个 id}（租户头 B）        → HTTP 404
+GET  /api/orders/{上面这个 id}（租户头 A）        → HTTP 200
+POST 请求体里塞 {"tenant_id":"B"}（租户头 A）     → 201，落库 tenant_id 是 A

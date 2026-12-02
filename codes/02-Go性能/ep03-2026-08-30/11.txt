@@ -1,0 +1,2 @@
+alloc_objects = 1,800,009   迭代次数 = 200,000
+→ 9.000045 objects/op        ← 和 benchmem 完全吻合

@@ -1,0 +1,7 @@
+=== 手写版（只改了常量）===
+String()                 -> "OrderStatus(6)"
+Parse("OrderRefunding")  -> 报错: unknown OrderStatus "OrderRefunding"
+
+=== 生成版（常量 + 一次 go generate）===
+String()                 -> "OrderRefunding"
+Parse("OrderRefunding")  -> 6

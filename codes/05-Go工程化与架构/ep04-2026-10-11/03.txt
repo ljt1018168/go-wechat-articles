@@ -1,0 +1,14 @@
+argc=3
+  arg[0]="one two three"
+  arg[1]="four"
+  arg[2]="3"
+DOLLAR=$
+GOARCH=arm64
+GOFILE=env.go
+GOLINE=5
+GOOS=darwin
+GOPACKAGE=exp2
+GOROOT=/usr/local/go
+DOLLAR_expands_to=$
+PATH_first_entry=/usr/local/go/bin
+var-inside-quotes: GOFILE=env.go GOLINE=11 GOPACKAGE=exp2

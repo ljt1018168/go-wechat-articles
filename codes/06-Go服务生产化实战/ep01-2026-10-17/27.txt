@@ -1,0 +1,2 @@
+BenchmarkListOrders/scope_check_only-10     73766644    16.21 ns/op     0 B/op    0 allocs/op
+BenchmarkListOrders/list_orders-10             82448     14361 ns/op   5256 B/op  133 allocs/op

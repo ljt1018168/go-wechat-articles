@@ -1,0 +1,4 @@
+shared  删除后   : 文件里还能搜到标记 200 次
+shared  VACUUM后 : 0 次
+shared  secure_delete: 0 次（DELETE 当场擦零）
+per-db  删文件后 : 文件都没了

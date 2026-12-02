@@ -1,0 +1,4 @@
+[otel] "level"=4 "msg"="TracerProvider created" "config"={"SpanProcessors":[{"Type"="BatchSpanProcessor"
+"Config"={"MaxQueueSize"=2048 "BatchTimeout"="5s" "ExportTimeout"="30s" "MaxExportBatchSize"=512
+"BlockOnQueueFull"=false}}] "SamplerType"="trace.alwaysOnSampler" "IDGeneratorType"="*trace.randomIDGenerator"
+"SpanLimits"={"AttributeValueLimit"=-1 "AttributeCountLimit"=128 "EventCountLimit"=128 "LinkCountLimit"=128 ...}}

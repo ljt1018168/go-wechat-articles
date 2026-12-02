@@ -1,0 +1,3 @@
+racy result = 29119 (期望 50000)
+racy result = 25364 (期望 50000)
+racy result = 27519 (期望 50000)

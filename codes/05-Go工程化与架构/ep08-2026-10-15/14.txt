@@ -1,0 +1,1 @@
+NewLimiter(200, 0)：Allow() 通过 0/10 次；Wait() 返回 err=rate: Wait(n=1) exceeds limiter's burst 0

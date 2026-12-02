@@ -1,0 +1,2 @@
+BenchmarkIsCondWrong-10   1000000000   0.2244 ns/op
+BenchmarkIsCondRight-10   1000000000   0.2277 ns/op

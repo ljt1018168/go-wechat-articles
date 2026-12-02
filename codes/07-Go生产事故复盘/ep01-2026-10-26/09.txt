@@ -1,0 +1,1 @@
+go tool pprof -base t1.pprof t2.pprof -sample_index=inuse_space

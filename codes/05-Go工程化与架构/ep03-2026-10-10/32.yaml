@@ -1,0 +1,5 @@
+- name: golangci-lint
+  uses: golangci/golangci-lint-action@v8
+  with:
+    version: v2.13.2        # 别写 latest，见下
+    only-new-issues: true   # PR 上走 GitHub API 的 diff，等价于 --new-from-patch

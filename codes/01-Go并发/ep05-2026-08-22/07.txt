@@ -1,0 +1,1 @@
+./main.go:72:16: the cancel function returned by context.WithCancel should be called, not discarded, to avoid a context leak

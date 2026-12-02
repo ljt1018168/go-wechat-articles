@@ -1,0 +1,2 @@
+默认采样率：  BenchmarkConcat-10    182.6 ns/op
+memprofilerate=1： BenchmarkConcat-10   5722 ns/op    ← 慢了 31 倍

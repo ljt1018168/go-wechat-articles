@@ -1,0 +1,2 @@
+[panic] recovered: boom in handler
+    响应: status=500 body="internal error" (进程未崩)

@@ -1,0 +1,4 @@
+AlwaysSample                        valid=true  sampled=true   recording=true   trace_id=eeab8758
+TraceIDRatioBased(0.1)              valid=true  sampled=false  recording=false  trace_id=ce7f3f16
+ParentBased(TraceIDRatioBased(0.1)) valid=true  sampled=false  recording=false  trace_id=83d4d8e3
+TraceIDRatioBased(0)                valid=true  sampled=false  recording=false  trace_id=b5eeee83

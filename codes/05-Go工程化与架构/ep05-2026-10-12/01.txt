@@ -1,0 +1,4 @@
+archived: True
+stars:    14,387
+pushed:   2025-08-22
+license:  Apache-2.0

@@ -1,0 +1,4 @@
+GOMAXPROCS=1  metrics=1  NumCPU=10
+GOMAXPROCS=2  metrics=2  NumCPU=10
+GOMAXPROCS=4  metrics=4  NumCPU=10
+GOMAXPROCS=8  metrics=8  NumCPU=10

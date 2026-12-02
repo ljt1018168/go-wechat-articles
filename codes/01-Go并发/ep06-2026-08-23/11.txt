@@ -1,0 +1,9 @@
+=== RUN   TestLeakDetected
+    goleak_test.go:22: found unexpected goroutines:
+        [Goroutine 21 in state chan receive, with goleakdemo.leakingWorker.func1 on top of the stack:
+        goleakdemo.leakingWorker.func1()
+        	/tmp/goleak-demo/goleak_test.go:15 +0x24
+        created by goleakdemo.leakingWorker in goroutine 20
+        	/tmp/goleak-demo/goleak_test.go:14 +0x6c
+        ]
+--- FAIL: TestLeakDetected (0.45s)

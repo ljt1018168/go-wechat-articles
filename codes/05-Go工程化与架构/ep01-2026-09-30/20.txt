@@ -1,0 +1,3 @@
+    demo_test.go:42: Error: Received unexpected error: boom from goroutine
+    demo_test.go:46: 但父测试继续执行了，而且它自己不知道已失败
+--- FAIL: TestRequireInGoroutine (0.00s)

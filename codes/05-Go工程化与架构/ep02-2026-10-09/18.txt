@@ -1,0 +1,3 @@
+notify/strictness_test.go:115:23: cannot use (*tmSender)(nil) (value of type *tmSender)
+    as notify.Sender value in variable declaration: *tmSender does not implement
+    notify.Sender (missing method SendBatch)

@@ -1,0 +1,9 @@
+$ go get -tool golang.org/x/tools/cmd/stringer
+
+// go.mod
+tool (
+	golang.org/x/tools/cmd/stringer
+)
+
+// 用法：跑的是 go.mod 里钉死的那个版本
+$ go tool stringer -type=Color

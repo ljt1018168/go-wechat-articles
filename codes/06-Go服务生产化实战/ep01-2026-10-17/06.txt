@@ -1,0 +1,1 @@
+go run ./cmd/server -db data/orders.db -seed -addr 127.0.0.1:8080

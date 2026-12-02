@@ -1,0 +1,1 @@
+SET lock:order <唯一token> NX PX 30000

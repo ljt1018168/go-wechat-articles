@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "go-mini-mcp": {
+      "command": "go",
+      "args": ["run", "/path/to/your/main.go"],
+      "env": { "SOME_API_KEY": "sk-..." }
+    }
+  }
+}

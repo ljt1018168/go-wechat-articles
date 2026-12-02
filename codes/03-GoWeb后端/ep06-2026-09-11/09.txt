@@ -1,0 +1,3 @@
+BenchmarkNoTx-10            200000    196.1 ns/op    32 B/op    1 allocs/op
+BenchmarkTx-10              200000    456.6 ns/op   424 B/op    9 allocs/op
+BenchmarkTxWithRollback-10  200000    399.3 ns/op   312 B/op    8 allocs/op

@@ -1,0 +1,6 @@
+fatal error: all goroutines are asleep - deadlock!
+
+goroutine 1 [chan send]:
+main.main()
+	/tmp/gochan-deadlock/main.go:11 +0x38
+exit status 2

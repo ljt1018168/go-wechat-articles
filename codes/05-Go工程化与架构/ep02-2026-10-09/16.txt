@@ -1,0 +1,7 @@
+$ go test ./notify/
+notify/bench_test.go:32:13: undefined: mocks.NewMockUserGetter
+notify/bench_test.go:81:15: undefined: mocks.NewMockUserGetter
+notify/strictness_test.go:48:16: undefined: mocks.NewMockSender
+notify/welcome_test.go:35:17: undefined: mocks.NewMockUserGetter
+notify/welcome_test.go:36:18: undefined: mocks.NewMockSender
+FAIL	example.com/mockdemo/notify [build failed]

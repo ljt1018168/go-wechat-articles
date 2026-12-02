@@ -1,0 +1,7 @@
+[lc] OnStart #1 server   →  [start] Server.Start
+[lc] OnStart #2 cache
+[lc] OnStart #3 db
+   ...（RUNNING，等信号）...
+[lc] OnStop  #3 db       →  [close] DB.Close
+[lc] OnStop  #2 cache    →  [close] Cache.Close
+[lc] OnStop  #1 server   →  [stop]  Server.Stop

@@ -1,0 +1,3 @@
+internal/store/mysql.go:27:25: (*database/sql.DB).Query must not be called. use (*database/sql.DB).QueryContext (noctx)
+internal/store/mysql.go:27:25: rows.Err must be checked (rowserrcheck)
+internal/store/mysql.go:27:25: Rows/Stmt/NamedStmt was not closed (sqlclosecheck)

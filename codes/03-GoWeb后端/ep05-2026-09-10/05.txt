@@ -1,0 +1,2 @@
+[lifetime=0(默认)] opens=18 MaxLifetimeClosed=0 Open=18 Idle=18
+[lifetime=60ms] opens=25 MaxLifetimeClosed=19 Open=6 Idle=6

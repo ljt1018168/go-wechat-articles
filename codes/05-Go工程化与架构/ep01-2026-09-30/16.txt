@@ -1,0 +1,5 @@
+    demo_test.go:23: Error: Received unexpected error: id must be positive
+    demo_test.go:24: Error: Expected value not to be nil.
+--- FAIL: TestWithAssert (0.00s)
+panic: runtime error: invalid memory address or nil pointer dereference [recovered]
+[signal SIGSEGV: segmentation violation code=0x2 addr=0x0 pc=0x104cfad7c]

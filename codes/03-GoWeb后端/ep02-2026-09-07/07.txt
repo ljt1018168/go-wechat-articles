@@ -1,0 +1,4 @@
+--- 正确写法 请求 /404 ---
+[log] GET    /404       status=404 bytes=10 dur=0s
+--- 错误写法 请求 /404 ---
+[naive-log] GET    /404       status=?(拿不到)

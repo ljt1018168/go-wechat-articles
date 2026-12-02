@@ -1,0 +1,2 @@
+BenchmarkClaimAtomic-10    29219 ns/op    735 B/op    22 allocs/op
+BenchmarkChanRecv-10       2.658 ns/op      0 B/op     0 allocs/op

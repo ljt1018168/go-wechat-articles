@@ -1,0 +1,1 @@
+{"bytes_retained":51246848,"n":200000,"objects_retained":600080}

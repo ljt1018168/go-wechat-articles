@@ -1,0 +1,6 @@
+GET   /users/42          -> 200 Allow=""           body="GET user 42"
+POST  /users             -> 201 Allow=""           body="created"
+DELETE /users/42         -> 405 Allow="GET, HEAD"  body="Method Not Allowed"
+GET   /files/docs/a/b.txt -> 200 Allow=""          body="file: docs/a/b.txt"
+GET   /posts/            -> 200 Allow=""           body="posts index (trailing slash only)"
+GET   /posts             -> 301 Allow=""           body="<a href=\"/posts/\">Moved Permanently</a>."

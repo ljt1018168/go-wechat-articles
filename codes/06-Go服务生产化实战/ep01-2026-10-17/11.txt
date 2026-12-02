@@ -1,0 +1,2 @@
+cmd/badcall/main.go:14:45: cannot use "0199a5c8-1c00-7a01-9f8e-000000000001"
+  (untyped string constant) as store.Scope value in argument to db.ListOrders

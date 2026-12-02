@@ -1,0 +1,6 @@
+$ go tool pprof -sample_index=alloc_space -top -nodecount=8 mem_concat.prof
+Type: alloc_space
+Showing nodes accounting for 4.73GB, 100% of 4.73GB total
+      flat  flat%   sum%        cum   cum%
+    4.73GB   100%   100%     4.73GB   100%  memdemo.buildConcat (inline)
+         0     0%   100%     4.73GB   100%  memdemo.BenchmarkConcat

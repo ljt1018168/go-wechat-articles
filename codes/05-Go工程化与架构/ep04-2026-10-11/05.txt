@@ -1,0 +1,7 @@
+generate #1 real=0.44   (200 个生成器进程)
+generate #2 real=0.44   (200 个生成器进程)
+generate #3 real=0.45   (200 个生成器进程)
+
+build    #1 real=0.07
+build    #2 real=0.07
+build    #3 real=0.07

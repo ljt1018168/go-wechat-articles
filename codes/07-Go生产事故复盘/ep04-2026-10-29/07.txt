@@ -1,0 +1,1 @@
+lsof 总条目: 310   CLOSE_WAIT: 300   ESTABLISHED: 0

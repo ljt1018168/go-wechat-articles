@@ -1,0 +1,4 @@
+otel.sdk.processor.span.processed{error.type=queue_full,...}  46928
+otel.sdk.processor.span.processed{...}                         3072
+otel.sdk.span.live{otel.span.sampling_result=RECORD_AND_SAMPLE}  0
+otel.sdk.span.started{otel.span.parent.origin=none,...}      51500

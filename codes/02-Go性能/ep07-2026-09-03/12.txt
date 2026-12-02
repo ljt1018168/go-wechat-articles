@@ -1,0 +1,5 @@
+$ GODEBUG=schedtrace=1000 ./bin-schedlat 4
+SCHED 0ms: gomaxprocs=10 idleprocs=7 threads=5 spinningthreads=1 needspinning=0 idlethreads=0 runqueue=0 [1 0 0 0 0 0 0 0 0 0]
+SCHED 1008ms: gomaxprocs=10 idleprocs=0 threads=11 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=21 [0 1 2 1 1 0 1 2 0 1]
+SCHED 2009ms: gomaxprocs=10 idleprocs=0 threads=11 spinningthreads=0 needspinning=1 idlethreads=0 runqueue=20 [1 0 0 0 1 2 2 2 2 0]
+...

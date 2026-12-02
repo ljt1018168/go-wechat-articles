@@ -1,0 +1,19 @@
+internal/batch/batch.go:15:16: Error return value of `json.Unmarshal` is not checked (errcheck)
+internal/batch/batch.go:21:16: Error return value of `json.Unmarshal` is not checked (errcheck)
+internal/batch/batch.go:27:16: Error return value of `json.Unmarshal` is not checked (errcheck)
+internal/httpapi/client.go:36:9: Error return value of `io.Copy` is not checked (errcheck)
+internal/store/mysql.go:44:51: Error return value of `(*database/sql.Row).Scan` is not checked (errcheck)
+internal/user/service.go:40:35: printf: log.Printf format %d has arg u.Name of wrong type string (govet)
+internal/user/service.go:60:2: ineffectual assignment to quota (ineffassign)
+internal/user/service.go:55:9: S1025: the argument is already a string, there's no need to use fmt.Sprintf (staticcheck)
+internal/store/mysql.go:8:7: const mysqlDSN is unused (unused)
+internal/store/mysql.go:22:6: func connString is unused (unused)
+internal/user/service.go:44:6: func normalizeEmail is unused (unused)
+internal/user/service.go:68:6: func legacyParse is unused (unused)
+
+12 issues:
+* errcheck: 5
+* govet: 1
+* ineffassign: 1
+* staticcheck: 1
+* unused: 4

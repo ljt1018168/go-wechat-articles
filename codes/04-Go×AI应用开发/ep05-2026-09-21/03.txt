@@ -1,0 +1,7 @@
+问题：goroutine 泄漏怎么排查
+
+<context>
+[1] Go 的 goroutine 泄漏通常发生在忘记关闭 channel 或者没消费完的时候
+[2] Go 的 pprof 可以用来做 CPU 和内存的性能分析
+[3] 向量数据库如 Milvus 和 Qdrant 专门存储和检索高维向量
+</context>

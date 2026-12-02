@@ -1,0 +1,6 @@
+[produce] ChanQueue 生产1000/消费100，缓冲里还剩 900 条（全在 RAM）
+[produce] FileQueue 生产1000/消费100，磁盘上还剩 900 条（offset 已落盘）
+[produce] >>> os.Exit(0) 模拟进程崩溃 <<<
+
+[recover] 重启后新建 ChanQueue，可恢复消息 = 0（全部丢失）
+[recover] 重启后重新打开 FileQueue，磁盘上未消费 = 900（全部还在，可继续消费）

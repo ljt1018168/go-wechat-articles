@@ -1,0 +1,2 @@
+BenchmarkParseValidate-10      2154322    545.2 ns/op     400 B/op     8 allocs/op
+BenchmarkParseValidateLenient  1336232    887.4 ns/op     872 B/op    19 allocs/op

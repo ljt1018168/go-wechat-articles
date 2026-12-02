@@ -1,0 +1,3 @@
+internal/httpapi/client.go:19:23: response body must be closed (bodyclose)
+internal/httpapi/client.go:19:15: G107: Potential HTTP request made with variable url (gosec)
+internal/httpapi/client.go:19:23: net/http.Get must not be called. use net/http.NewRequestWithContext ... (noctx)

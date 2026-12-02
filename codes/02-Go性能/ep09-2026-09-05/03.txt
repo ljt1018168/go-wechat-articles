@@ -1,0 +1,1 @@
+BenchmarkRenderLineNaive-10   181 ns/op   160 B/op   7 allocs/op

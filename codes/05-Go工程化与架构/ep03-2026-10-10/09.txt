@@ -1,0 +1,4 @@
+internal/httpapi/client.go:19:23: response body must be closed (bodyclose)
+internal/httpapi/client.go:32:23: response body must be closed (bodyclose)
+2 issues:
+* bodyclose: 2

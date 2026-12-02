@@ -1,0 +1,6 @@
+      flat  flat%   sum%        cum   cum%
+     2.65s 65.11% 65.11%      2.65s 65.11%  runtime.kevent
+     0.68s 16.71% 81.82%      0.68s 16.71%  runtime.madvise
+     0.15s  3.69% 85.50%      0.15s  3.69%  runtime.pthread_cond_wait
+     0.04s  0.98% 93.61%      0.07s  1.72%  runtime.mallocgc
+     0.03s  0.74% 95.33%      0.07s  1.72%  fmt.(*pp).doPrintf

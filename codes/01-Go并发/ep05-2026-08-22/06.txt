@@ -1,0 +1,2 @@
+每次 cancel(): goroutine 1 -> 1 (回到基线)
+从不 cancel:  goroutine 1 -> 201 (泄漏 +200)

@@ -1,0 +1,1 @@
+time.Tick(0) == nil ? true

@@ -1,0 +1,2 @@
+BenchmarkContextCancel-10     200000   103.4 ns/op   96 B/op   2 allocs/op
+BenchmarkSpawnAndCancel-10    200000   383.9 ns/op  240 B/op  4 allocs/op

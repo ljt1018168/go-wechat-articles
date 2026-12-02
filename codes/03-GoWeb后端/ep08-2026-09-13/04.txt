@@ -1,0 +1,3 @@
+BenchmarkChanHandoff-10       51903136    23.42 ns/op    0 B/op    0 allocs/op
+BenchmarkFileAppend-10          64160    16203 ns/op    0 B/op    0 allocs/op
+BenchmarkFileAppendFsync-10       379  3089199 ns/op    4 B/op    0 allocs/op

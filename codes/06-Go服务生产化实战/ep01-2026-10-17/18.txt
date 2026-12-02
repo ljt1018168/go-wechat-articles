@@ -1,0 +1,11 @@
+# A. 生产代码（跳过对照实验文件）
+扫描 16 个 Go 文件
+tenantlint: 16 个文件，0 处违规            ← 退出码 0
+
+# B. 连第一版的对照文件一起扫
+internal/store/orders_v1.go:16: [SQL_NO_TENANT_PREDICATE] 没有 tenant_id 谓词: SELECT id, tenant_id, …
+internal/store/orders_v1.go:17: [SQL_NO_TENANT_PREDICATE] 没有 tenant_id 谓词: SELECT COUNT(*) FROM orders WHERE 1 = 1
+tenantlint: 17 个文件，2 处违规             ← 退出码 1
+
+# C. 把 4 处"跨租户标记"全删掉，模拟有人赶需求抄近路
+tenantlint: 17 个文件，9 处违规             ← 退出码 1

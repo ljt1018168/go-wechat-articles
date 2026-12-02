@@ -1,0 +1,11 @@
+$ go tool pprof -sample_index=alloc_space -list=buildConcat mem_concat.prof
+Total: 4.73GB
+ROUTINE ======================== memdemo.buildConcat in /tmp/memdemo/line.go
+    4.73GB     4.73GB (flat, cum)   100% of Total
+         .          .     16:func buildConcat(f []string) string {
+         .          .     17:	s := ""
+         .          .     18:	for _, x := range f {
+    4.73GB     4.73GB     19:		s += x + " "
+         .          .     20:	}
+         .          .     21:	return s
+         .          .     22:}

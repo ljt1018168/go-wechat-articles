@@ -1,0 +1,6 @@
+goos: darwin  goarch: arm64  cpu: Apple M4  go1.23.3
+
+BenchmarkConcat-10          185.5 ns/op    744 B/op     9 allocs/op
+BenchmarkSprintf-10         583.0 ns/op   1016 B/op    26 allocs/op
+BenchmarkBuilder-10          80.1 ns/op    360 B/op     4 allocs/op
+BenchmarkBuilderGrow-10      37.8 ns/op    128 B/op     1 allocs/op

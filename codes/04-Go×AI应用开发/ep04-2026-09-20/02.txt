@@ -1,0 +1,9 @@
+Query: goroutine 泄漏怎么排查
+--- 无 IDF（纯 TF）的召回，看错排 ---
+  Top1  score=0.1761  向量数据库如 Milvus 和 Qdrant 专门存储和检索高维向量
+  Top2  score=0.1703  Go 的 goroutine 泄漏通常发生在忘记关闭 channel 或者没消费完的时候
+  Top3  score=0.1485  Go 的 pprof 可以用来做 CPU 和内存的性能分析
+--- 加 IDF 加权后的召回 ---
+  Top1  score=0.2996  Go 的 goroutine 泄漏通常发生在忘记关闭 channel 或者没消费完的时候
+  Top2  score=0.2324  Go 的 pprof 可以用来做 CPU 和内存的性能分析
+  Top3  score=0.1442  向量数据库如 Milvus 和 Qdrant 专门存储和检索高维向量

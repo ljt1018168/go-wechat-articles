@@ -1,0 +1,2 @@
+修复前：BenchmarkRetryFirstAttemptOK  7.51 ns/op  16 B/op  1 allocs/op
+修复后：BenchmarkRetryFirstAttemptOK  3.15 ns/op   0 B/op  0 allocs/op

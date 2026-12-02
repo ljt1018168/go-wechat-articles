@@ -1,0 +1,2 @@
+--- FAIL: TestAllRoutesRejectAnonymous_Loose
+    routes_test.go:42: GET /api/export                  匿名访问返回 200

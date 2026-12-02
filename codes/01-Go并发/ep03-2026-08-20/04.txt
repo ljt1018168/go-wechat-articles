@@ -1,0 +1,8 @@
+qcount   uint   // 缓冲里当前有几个元素
+dataqsiz uint   // 环形缓冲容量（无缓冲为 0）
+buf      unsafe.Pointer // 环形缓冲数组
+sendx    uint   // 下次写入缓冲的位置
+recvx    uint   // 下次从缓冲读取的位置
+recvq    waitq  // 等着的接收者（sudog 链表）
+sendq    waitq  // 等着的发送者（sudog 链表）
+lock     mutex  // 保护上面所有字段的一把锁

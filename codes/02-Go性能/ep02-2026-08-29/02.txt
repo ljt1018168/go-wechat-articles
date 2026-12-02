@@ -1,0 +1,8 @@
+File: cpudemo
+Type: cpu
+Duration:    510.32ms, Total samples = 360ms (70.54%)
+      flat  flat%   sum%        cum   cum%
+     350ms 97.22% 97.22%      360ms   100%  main.slowHot (inline)
+      10ms  2.78%   100%       10ms  2.78%  runtime.asyncPreempt
+         0     0%   100%      360ms   100%  main.main
+         0     0%   100%      360ms   100%  runtime.main

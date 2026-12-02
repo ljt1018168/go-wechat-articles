@@ -1,0 +1,13 @@
+$ go run ./cmd/count
+
+# 去重后
+入参 ids        = [101 202 202 303]
+Welcome 返回    = 3 封
+底层真实查询次数 = 3 次
+每个收件人收到   = map[alice@example.com:1 bob@example.com:1 carol@example.com:1]
+
+# 回退到逐个 Get
+入参 ids        = [101 202 202 303]
+Welcome 返回    = 4 封
+底层真实查询次数 = 4 次
+每个收件人收到   = map[alice@example.com:1 bob@example.com:2 carol@example.com:1]

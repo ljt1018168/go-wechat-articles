@@ -1,0 +1,9 @@
+$ ./coverage-gate.sh 80 ./...
+覆盖率 85.7% >= 80%  通过
+exit=0
+
+$ ./coverage-gate.sh 90 ./...
+覆盖率 85.7% < 90%  不通过
+拉低覆盖率的函数:
+  github.com/taoge/gotest-demo/order/order.go:47:	TotalWithDiscount	0.0%
+exit=1

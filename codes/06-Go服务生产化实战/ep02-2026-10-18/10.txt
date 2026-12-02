@@ -1,0 +1,7 @@
+fatal error: concurrent map read and map write
+
+goroutine 21 [running]:
+internal/runtime/maps.fatal(...)
+main.main.func1()
+	/tmp/conflab/cmd/e4crash/main.go:24
+EXIT_CODE=2

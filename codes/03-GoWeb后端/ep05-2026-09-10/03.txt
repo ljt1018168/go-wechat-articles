@@ -1,0 +1,4 @@
+[默认(不配置: open=inf idle=2)] opens=80 MaxIdleClosed=78 Open=2 Idle=2
+[只调MaxOpen=50(忘了idle, idle=2)] opens=80 MaxIdleClosed=78 Open=2 Idle=2
+[调优(open=50 idle=50)] opens=50 MaxIdleClosed=0 Open=50 Idle=50
+[池太小(open=5 idle=5)] WaitCount=45 WaitDuration=105ms Open=5 Idle=5

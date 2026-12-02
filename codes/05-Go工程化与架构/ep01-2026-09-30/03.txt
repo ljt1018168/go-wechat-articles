@@ -1,0 +1,6 @@
+$ go test -cover -coverprofile=lie.out ./...
+ok  	example.com/covlie	0.322s	coverage: 100.0% of statements
+
+$ go tool cover -func=lie.out
+example.com/covlie/divide.go:5:	Divide		100.0%
+total:				(statements)	100.0%

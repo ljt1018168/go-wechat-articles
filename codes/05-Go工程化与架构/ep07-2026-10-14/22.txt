@@ -1,0 +1,1 @@
+[otel] "level"=8 "msg"="exporting spans" "count"=512 "total_dropped"=47440

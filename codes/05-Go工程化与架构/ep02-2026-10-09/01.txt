@@ -1,0 +1,3 @@
+Get(101) 被调 1 次
+Get(202) 被调 2 次
+Send(bob@example.com) 被调 2 次

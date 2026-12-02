@@ -1,0 +1,4 @@
+ 4: X-Version=stable-fallback body=old
+ 5: X-Version=stable-fallback body=old
+ 9: X-Version=canary          body=new
+灰度命中 1，回落 9，总耗时 50ms

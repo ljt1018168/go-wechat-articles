@@ -1,0 +1,1 @@
+BenchmarkPropagation-10   293.0 ns/op   264 B/op   8 allocs/op

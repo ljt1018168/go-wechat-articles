@@ -1,0 +1,3 @@
+    demo_test.go:31: Error: Received unexpected error: id must be positive
+--- FAIL: TestWithRequire (0.00s)
+FAIL

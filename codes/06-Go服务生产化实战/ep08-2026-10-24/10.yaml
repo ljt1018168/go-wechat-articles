@@ -1,0 +1,26 @@
+groups:
+  - name: orders
+    rules:
+      # 1) 抓取失败（进程在，只是抓不到）
+      - alert: OrdersTargetDown
+        expr: up{job="orders"} == 0
+        for: 1m
+
+      # 2) series 消失（进程被删 / 被调度走 / 指标被改名）
+      - alert: OrdersMetricMissing
+        expr: absent_over_time(orders_total{job="orders"}[5m])
+        for: 2m
+
+      # 3) 业务停滞（进程在、指标在，但没在干活）
+      - alert: OrdersStalled
+        expr: rate(orders_total{job="orders"}[5m]) < 1
+        for: 10m
+
+      # 4) 延迟长尾（不用平均值，用超阈值占比）
+      - alert: OrdersSlowRatio
+        expr: |
+          sum(rate(http_request_duration_seconds_bucket{job="orders",le="5"}[5m]))
+            / sum(rate(http_request_duration_seconds_count{job="orders"}[5m])) < 0.99
+        for: 3m
+        labels:
+          severity: page

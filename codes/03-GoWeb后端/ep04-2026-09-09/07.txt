@@ -1,0 +1,7 @@
+--- 请求开始，派生两个后台 goroutine ---
+[good] 后台工作中
+[bad] 后台还在跑（goroutine 泄漏中）
+[good] 收到取消信号，退出后台 goroutine
+[bad] 后台还在跑（goroutine 泄漏中）
+[bad] 后台还在跑（goroutine 泄漏中）
+--- main 退出 ---

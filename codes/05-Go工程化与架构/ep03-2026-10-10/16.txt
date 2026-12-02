@@ -1,0 +1,3 @@
+level=info msg="[runner] Processors filtering stat (in/out):
+  cgo: 49/49, generated_file_filter: 49/39, exclusion_rules: 39/38,
+  uniq_by_line: 38/21, max_per_file_from_linter: 21/21"

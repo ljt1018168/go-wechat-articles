@@ -1,0 +1,1 @@
+--max-issues-per-linter int   Maximum issues count per one linter. Set to 0 to disable (default 50)

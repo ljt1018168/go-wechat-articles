@@ -1,0 +1,2 @@
+panic: pattern "GET /users/{name}" (registered at .../main.go:96) conflicts with pattern "GET /users/{id}" (registered at .../main.go:95):
+GET /users/{name} matches the same requests as GET /users/{id}

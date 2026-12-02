@@ -1,0 +1,2 @@
+err=<nil>
+total=716ms ttft=53ms events=14 text="Go 调大模型 API，核心是按事件边界读流。"

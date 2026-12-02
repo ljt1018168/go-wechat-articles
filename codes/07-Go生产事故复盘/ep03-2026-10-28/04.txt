@@ -1,0 +1,2 @@
+baseline    : gc=1 stacks=0.3MB
+after stacks: gc=1 stacks=1501.6MB

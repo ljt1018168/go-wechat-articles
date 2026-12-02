@@ -1,0 +1,4 @@
+第一次 tick 在 502ms（周期 500ms）
+Reset(100ms) 后第 1 次 tick 在 102ms
+Reset(100ms) 后第 2 次 tick 在 202ms
+Reset(100ms) 后第 3 次 tick 在 302ms

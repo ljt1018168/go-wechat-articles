@@ -1,0 +1,13 @@
+[Demo1] 创建 200000 个被阻塞的 goroutine（close 前 NumGoroutine=200001）
+[Demo1]   Alloc 增量 = 111.2 MiB (583 B/个)
+[Demo1]   Sys   增量 = 510.2 MiB (2675 B/个)
+[Demo1]   创建+park 耗时 = 1.147928334s
+[Demo1]   close 后全部唤醒耗时 = 28.206709ms (≈ 709 万次唤醒/秒)
+
+[Demo2a] 无缓冲收到: 1
+[Demo2b] 缓冲先收1: 1
+[Demo2b] 缓冲再收2: 2
+[Demo2c] 关闭后接收: v=0 ok=false （立即返回，不阻塞）
+[Demo2d] nil channel 两个分支都被跳过 -> 走到 default（说明它永远阻塞）
+
+[Demo4] 缓冲已满，default 立即执行，没有阻塞

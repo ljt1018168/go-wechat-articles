@@ -1,0 +1,8 @@
+$ go test -coverpkg=./... -coverprofile=o2.out ./order
+$ go tool cover -func=o2.out
+money.go:30:	ParseAmount		70.8%
+money.go:77:	FormatCents		0.0%
+money.go:88:	ApplyDiscount		0.0%
+order.go:28:	TotalCents		90.9%
+order.go:47:	TotalWithDiscount	0.0%
+total:				55.1%

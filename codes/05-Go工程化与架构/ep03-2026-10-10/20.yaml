@@ -1,0 +1,54 @@
+version: "2"
+
+run:
+  timeout: 3m
+  tests: true
+  relative-path-mode: gomod
+
+linters:
+  default: standard
+  enable:
+    - bodyclose        # 响应体必须关
+    - noctx            # 出网/出库必须带 context
+    - errorlint        # %w / errors.Is / errors.As 的用法
+    - gosec            # 安全规则
+    - sqlclosecheck    # rows/stmt 必须关
+    - rowserrcheck     # rows.Err() 必须查
+    - nolintlint       # //nolint 必须写清楚
+    - misspell         # 注释里的拼写
+    - durationcheck    # time.Duration 相乘不会变成秒
+    - perfsprint       # fmt.Sprintf 的廉价替代
+    - unconvert        # 无意义的类型转换
+    - prealloc         # 切片能预分配
+  settings:
+    errcheck:
+      check-type-assertions: true
+      check-blank: true
+    nolintlint:
+      require-explanation: true
+      require-specific: true
+  exclusions:
+    generated: lax
+    presets:
+      - comments
+      - std-error-handling
+    rules:
+      - path: _test\.go
+        linters:
+          - gosec
+          - rowserrcheck
+          - sqlclosecheck
+
+formatters:
+  enable:
+    - gofmt
+    - goimports
+
+issues:
+  max-issues-per-linter: 0
+  max-same-issues: 0
+
+output:
+  sort-order:
+    - linter
+    - file

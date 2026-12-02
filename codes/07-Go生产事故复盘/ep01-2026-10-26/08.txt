@@ -1,0 +1,9 @@
+# go.mod 写 go 1.21
+Showing nodes accounting for 600011, 99.82% of 601081 total
+      flat  flat%   sum%        cum   cum%
+    400000 66.55% 66.55%     600013 99.82%  time.NewTicker
+    200010 33.28% 99.82%     200010 33.28%  time.newTimer
+
+# go.mod 写 go 1.23.3
+Showing nodes accounting for 729, 80.64% of 904 total
+       357 39.49% 39.49%        357 39.49%  sync.runtime_notifyListWait

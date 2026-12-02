@@ -1,0 +1,3 @@
+cmd/deprecated/main.go:11:15: google.golang.org/grpc.Dial is deprecated: use NewClient instead.  Will be supported throughout 1.x.  (SA1019)
+cmd/deprecated/main.go:12:3: google.golang.org/grpc.WithInsecure is deprecated: use WithTransportCredentials and insecure.NewCredentials() instead. Will be supported throughout 1.x.  (SA1019)
+cmd/deprecated/main.go:13:3: google.golang.org/grpc.WithBlock is deprecated: this DialOption is not supported by NewClient. Will be supported throughout 1.x.  (SA1019)

@@ -1,0 +1,3 @@
+                  │   old.txt   │            trivial.txt             │
+                  │   sec/op    │   sec/op     vs base               │
+Concat-10          1.795µ ± 1%   1.832µ ± 2%  +2.03% (p=0.001 n=10)

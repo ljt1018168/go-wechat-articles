@@ -1,0 +1,3 @@
+起始 goroutine: 2
+buggy 200 次之后 goroutine: 302
+再跑 fixed 200 次之后 goroutine: 303

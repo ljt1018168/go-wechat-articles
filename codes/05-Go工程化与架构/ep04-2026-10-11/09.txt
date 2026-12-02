@@ -1,0 +1,5 @@
+含生成文件：coverage: 43.8% of statements
+  status.go:19        CalcFee   83.3%
+  status_string.go:7  String    20.0%
+
+不含生成文件（业务代码和测试完全没动）：coverage: 83.3%

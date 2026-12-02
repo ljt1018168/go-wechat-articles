@@ -1,0 +1,2 @@
+wire: missing/wiregeneric/injector.go:15:2: unknown pattern
+wire: example.com/di/missing/wiregeneric: generate failed

@@ -1,0 +1,24 @@
+{
+  "model": "gpt-4o-2024-08-06",
+  "messages": [
+    { "role": "user", "content": "根据订单判断是否通过审批，返回 JSON" }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "order_decision",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "approved": { "type": "boolean" },
+          "reason":   { "type": "string" },
+          "discount": { "type": "number" },
+          "category": { "type": "string", "enum": ["standard", "vip", "risk"] }
+        },
+        "required": ["approved", "reason", "discount", "category"]
+      }
+    }
+  }
+}

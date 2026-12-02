@@ -1,0 +1,5 @@
+突发 1500 条：生成耗时 1ms，Shutdown 结束总耗时 156ms，导出 1500 条，丢了 0 条（导出批次 3）
+  SDK 自观测指标：一个都没有（otel.sdk.* 需要显式打开 feature gate）
+
+突发 50000 条：生成耗时 28ms，Shutdown 结束总耗时 261ms，导出 2560 条，丢了 47440 条（导出批次 5）
+  SDK 自观测指标：一个都没有（otel.sdk.* 需要显式打开 feature gate）

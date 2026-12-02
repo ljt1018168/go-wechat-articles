@@ -1,0 +1,4 @@
+      flat  flat%   sum%        cum   cum%
+      3004   100%   100%       3004   100%  runtime.gopark
+         0     0%   100%       3000 99.83%  main.handlerLeakGoroutine.func1
+         0     0%   100%       3000 99.83%  runtime.chanrecv

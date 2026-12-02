@@ -1,0 +1,2 @@
+BenchmarkUnbounded-10     	 9392	 127376 ns/op	   56079 B/op	 1001 allocs/op
+BenchmarkWorkerPool-10    	  555	2119561 ns/op	   60130 B/op	 1002 allocs/op

@@ -1,0 +1,2 @@
+billing 用宽松 Parser：HTTP 200 {"svc":"billing","uid":"bob","refunded":true}
+billing 校验 aud：    HTTP 401 {"svc":"billing","err":"token has invalid claims: ..."}

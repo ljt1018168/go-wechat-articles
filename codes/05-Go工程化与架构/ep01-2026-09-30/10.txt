@@ -1,0 +1,1 @@
+./loop_test.go:13:7: loop variable v captured by func literal

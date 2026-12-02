@@ -1,0 +1,3 @@
+--- PASS: TestTenantIsolationUnderConcurrency   并发 300 次请求，返回 3600 条订单，跨租户 0 条
+--- PASS: TestLegacyCacheKeyLeaks                旧缓存 key 下串租户 48 条（这正是我们想拦住的东西）
+--- PASS: TestMissingTenantRejected              5 个子用例全部通过

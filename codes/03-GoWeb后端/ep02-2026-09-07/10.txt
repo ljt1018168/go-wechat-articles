@@ -1,0 +1,3 @@
+[log] GET    /          status=200 bytes=2 dur=0s
+[log] GET    /404       status=404 bytes=10 dur=0s
+[log] GET    /500       status=500 bytes=4 dur=0s

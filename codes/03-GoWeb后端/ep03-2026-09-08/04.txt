@@ -1,0 +1,2 @@
+GET /users/me    -> 200 body="literal-me"   // 字面量赢，和注册顺序无关
+GET /users/7     -> 200 body="wildcard"     // 没更具体的，通配兜底

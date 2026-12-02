@@ -1,0 +1,1 @@
+BenchmarkRenderLineFast-10   41.8 ns/op   80 B/op   1 allocs/op

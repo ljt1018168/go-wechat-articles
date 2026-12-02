@@ -1,0 +1,4 @@
+ 3388.62MB 45.82% 45.82%  3388.62MB 45.82%  strings.(*Builder).WriteString (inline)
+ 1622.48MB 21.94% 67.76%  1622.48MB 21.94%  strings.(*Builder).WriteByte (inline)
+ 1222.02MB 16.52% 84.28%  2377.61MB 32.15%  go-perf-ep09.renderLineNaive
+ 1152.59MB 15.58% 99.87%  1156.09MB 15.63%  fmt.Sprintf

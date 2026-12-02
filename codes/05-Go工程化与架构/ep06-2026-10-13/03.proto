@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+package order.v1;
+
+option go_package = "grpclab/gen/order/v1;orderv1";
+
+message OrderItem {
+  string sku = 1;
+  int32 quantity = 2;
+  int64 price_cents = 3;
+}
+
+message Order {
+  enum Status {
+    STATUS_UNSPECIFIED = 0;
+    STATUS_CREATED = 1;
+    STATUS_PAID = 2;
+  }
+  string order_id = 1;
+  string user_id = 2;
+  repeated OrderItem items = 3;
+  int64 total_cents = 4;
+  Status status = 5;
+  int64 created_at_unix = 6;
+}
+
+message CreateOrderRequest { string user_id = 1; repeated OrderItem items = 2; }
+message CreateOrderResponse { Order order = 1; }
+message GetOrderRequest { string order_id = 1; }
+message GetOrderResponse { Order order = 1; }
+message BatchCreateRequest { repeated CreateOrderRequest orders = 1; }
+message BatchCreateResponse { int32 created = 1; string last_order_id = 2; }
+message WatchOrdersRequest { string user_id = 1; int32 limit = 2; }
+
+service OrderService {
+  rpc CreateOrder(CreateOrderRequest) returns (CreateOrderResponse);
+  rpc GetOrder(GetOrderRequest) returns (GetOrderResponse);
+  rpc BatchCreateOrders(stream CreateOrderRequest) returns (BatchCreateResponse);
+  rpc WatchOrders(WatchOrdersRequest) returns (stream Order);
+}

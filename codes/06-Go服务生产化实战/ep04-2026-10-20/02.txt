@@ -1,0 +1,1 @@
+重跑 ALTER: err = SQL logic error: duplicate column name: channel (1)

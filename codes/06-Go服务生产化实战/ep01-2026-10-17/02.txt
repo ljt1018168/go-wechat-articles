@@ -1,0 +1,12 @@
+tenancy-lab/
+├── cmd/
+│   ├── server/        # 本地起服务
+│   ├── selfcheck/     # 上线前的跨租户自检
+│   ├── tenantlint/    # CI 里的静态检查器（go/ast 手写）
+│   ├── adminreport/   # 合法的跨租户出口（后台报表）
+│   └── lab-e1/ e2/ e3 # 三个实验，对应本文的实测数据
+└── internal/
+    ├── tenant/        # 租户 ID + 唯一的 ctx 读取口
+    ├── store/         # Scope + 仓储（SQL 都在这里）
+    ├── cache/         # 20 行的 TTL 缓存
+    └── api/           # HTTP 边界

@@ -1,0 +1,6 @@
+go build ./...   -> OK
+go vet ./...     -> OK
+go generate ./... && git diff --exit-code   -> 拦下，exit=1
+
+ service/order.go            | 2 ++
+ service/order_status_gen.go | 3 +++

@@ -1,0 +1,2 @@
+BenchmarkConcatPlus-10      668047    1765 ns/op    5664 B/op    99 allocs/op
+BenchmarkConcatBuilder-10  7320885     164.0 ns/op   248 B/op     5 allocs/op

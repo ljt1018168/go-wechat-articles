@@ -1,0 +1,7 @@
+go=go1.23.3 GOMAXPROCS=1 GODEBUG=""
+tick 1 期望=100ms 实际=112ms
+tick 2 期望=200ms 实际=213ms
+tick 3 期望=300ms 实际=337ms
+tick 4 期望=400ms 实际=437ms
+tick 5 期望=500ms 实际=537ms
+main 正常结束

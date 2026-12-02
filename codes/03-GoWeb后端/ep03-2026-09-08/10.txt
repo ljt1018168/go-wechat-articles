@@ -1,0 +1,3 @@
+BenchmarkStdServeMux-10   100000   28172 ns/op   5658 B/op   82 allocs/op
+BenchmarkChi-10           100000   27124 ns/op   5812 B/op   71 allocs/op
+BenchmarkHttpRouter-10    100000   27010 ns/op   5442 B/op   70 allocs/op

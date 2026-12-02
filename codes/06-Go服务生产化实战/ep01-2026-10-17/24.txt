@@ -1,0 +1,15 @@
+== 多租户自检 · tenant isolation self-check ==
+PASS 健康检查可匿名访问                GET /healthz
+PASS 缺租户头 → 400                    status=400
+PASS 非法租户 ID → 400                 status=400
+PASS A 列单 → 200                      共 12 条，越界 0 条
+PASS B 列单无 A 的数据                   共 12 条，越界 0 条
+PASS A 访问 B 的订单 → 404               status=404
+PASS B 访问自己的订单 → 200               status=200
+PASS 不存在的订单和别人的订单同形          status=404
+PASS 请求体塞 tenant_id 无效，仍写进 A     status=201
+PASS 缓存不串租户                       A/B 交替 6 轮，越界 0 条
+PASS 异步任务租户边界                   A 的 paid 单量 = 8
+PASS 库层面复核 A 的单量                 库里 A = 13，列表 12 + 新建 1
+
+自检通过：所有跨租户路径都被挡住

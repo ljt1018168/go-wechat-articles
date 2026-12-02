@@ -1,0 +1,7 @@
+12   OK       122        1    9.89           ok         ok         ok
+---- 12s: 目标进程被 Kill（SIGKILL），继续抓取 ----
+13   失败       -          0    9.89           ok         FIRING     ok
+...
+70   失败       -          0    9.97           ok         FIRING     ok
+71   失败       -          0    空(无数据)         不评估        FIRING     ok
+72   失败       -          0    空(无数据)         不评估        FIRING     FIRING
